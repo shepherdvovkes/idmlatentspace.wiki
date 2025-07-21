@@ -249,13 +249,16 @@ This project is released under the '''[[MIT License]]''', allowing free use, mod
 
 === Industry Applications ===
 
+
+=== Industry Applications ===
+
 * '''[https://www.native-instruments.com/ Native Instruments]''' - Professional music software and synthesizer development
 * '''[https://splice.com/ Splice]''' - AI-powered music creation platform and sample library
 * '''[https://www.landr.com/ LANDR]''' - Automated mastering service with ML algorithms
 * '''[https://endel.io/ Endel]''' - Adaptive ambient music generation using AI
-* '''[https://www.access-music.de/ Access Virus C]''' - Hardware synthesizer with preset compatibility
-* '''[https://www.davesmith.com/ DSI Prophet 08]''' - Analog synthesizer with parameter automation
-* '''[https://www.access-music.de/wiki/Osiris DSP56300 - OSIRIS]''' - Virus emulation for Mac systems
+* '''[https://www.access-music.de/ Access Virus C]''' - Hardware synthesizer with preset compatibility ([https://www.vintagesynth.com/access/virus.php Vintage Synth Explorer], [https://en.wikipedia.org/wiki/Access_Virus Wikipedia])
+* '''[https://sequential.com/product/prophet-08/ DSI Prophet 08]''' - Analog synthesizer with parameter automation ([https://cdn.sequential.com/wp-content/uploads/2016/04/Prophet08_Manual_v1.0.pdf Manual PDF], [https://en.wikipedia.org/wiki/Prophet_%2708 Wikipedia])
+* '''[https://www.gearmulator.com/osirus/ DSP56300 - OSIRIS]''' - Virus emulation for Mac systems ([https://github.com/Gearmulator/gearmulator GitHub], [https://bedroomproducersblog.com/2023/11/21/osirus-virus-c-emulator/ BPB Article])
 * '''[https://www.uaudio.com/ Universal Audio SPARK]''' - AI-powered music production assistant
 * '''[https://www.ableton.com/live/ Ableton Live 12]''' - Digital audio workstation with ML features
 * '''[https://maxforlive.com/ Max for Live]''' - Visual programming environment for Ableton Live
