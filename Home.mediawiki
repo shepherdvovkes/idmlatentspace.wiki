@@ -1,0 +1,282 @@
+# IDM Latent Space Wiki
+
+{{Infobox project
+| name = IDM Latent Space
+| logo = 
+| screenshot = 
+| developer = [[User:ShepherdVovkes|Shepherd Vovkes]]
+| latest_release_version = 1.0.0
+| latest_release_date = {{Start date|2025|01|21}}
+| programming_language = [[Python]]
+| operating_system = Cross-platform
+| genre = [[Machine Learning]], [[Audio Analysis]], [[Electronic Music]]
+| license = [[MIT License]]
+| website = {{URL|https://github.com/shepherdvovkes/idmlatentspace}}
+}}
+
+Welcome to the '''IDM Latent Space''' project wiki! This is a comprehensive machine learning research project focused on analyzing and generating [[Intelligent Dance Music]] (IDM) and electronic music through latent space representations of synthesizer presets.
+
+== Quick Start ==
+
+{{Main|Installation Guide}}
+
+<syntaxhighlight lang="bash">
+# Clone the repository
+git clone https://github.com/shepherdvovkes/idmlatentspace.git
+cd idmlatentspace
+
+# Install dependencies
+pip install sysex-toolkit numpy
+
+# Run analysis
+python updated_preset_analyzer.py
+</syntaxhighlight>
+
+== Project Overview ==
+
+The '''IDM Latent Space''' project transforms high-dimensional synthesizer preset data into compact, machine learning-friendly representations. By analyzing '''Access Virus''' and '''Osiris''' synthesizer presets, the system creates reduced-dimensional spaces (32D, 64D, 128D) that preserve musical characteristics while enabling AI applications.
+
+=== Key Features ===
+
+{{Feature list
+| feature1 = '''SysEx Analysis''' - Parse and decode synthesizer preset files
+| feature2 = '''Dimensionality Reduction''' - Convert 384-parameter presets to compact vectors  
+| feature3 = '''Genre Classification''' - Analyze preset suitability for electronic music styles
+| feature4 = '''MIDI Integration''' - Preserve CC controller mappings for DAW workflows
+| feature5 = '''ML-Ready Outputs''' - Generate NumPy arrays and structured data formats
+}}
+
+== Navigation ==
+
+=== Core Documentation ===
+
+{| class="wikitable"
+! Section !! Description !! Key Pages
+|-
+| '''[[Technical Documentation]]''' || Implementation details and API reference || [[API Reference]], [[Data Structures]], [[Analysis Pipeline]]
+|-
+| '''[[User Guide]]''' || Getting started and usage examples || [[Installation Guide]], [[Basic Usage]], [[Advanced Features]]  
+|-
+| '''[[Academic Background]]''' || Research foundation and theory || [[KubMLOps Papers]], [[Latent Space Theory]], [[Related Work]]
+|-
+| '''[[Development]]''' || Contributing and extending the project || [[Contributing Guide]], [[Code Standards]], [[Testing]]
+|}
+
+=== Quick Access ===
+
+{{Navigation box
+| title = Popular Pages
+| list1 = 
+* [[Installation Guide]] - Get up and running quickly
+* [[Basic Usage]] - Your first preset analysis  
+* [[API Reference]] - Complete method documentation
+* [[Academic Background]] - Research papers and theory
+* [[Examples]] - Code samples and use cases
+}}
+
+== What's New ==
+
+=== Recent Updates ===
+
+* '''2025-01-21''' - Initial release with Osiris preset support
+* '''2025-01-21''' - Added comprehensive MediaWiki documentation
+* '''2025-01-21''' - Released KubMLOps academic papers
+* '''2025-01-21''' - Implemented 32D/64D/128D dimensionality reduction
+
+=== Upcoming Features ===
+
+* Real-time preset analysis API
+* Web-based visualization dashboard  
+* Additional synthesizer format support
+* Generative model integration
+
+== Getting Started ==
+
+=== Prerequisites ===
+
+{{Prerequisites
+| python_version = Python 3.7+
+| dependencies = SysEx Toolkit, NumPy, JSON
+| hardware = Standard desktop/laptop (GPU optional)
+| knowledge = Basic Python programming, synthesizer familiarity helpful
+}}
+
+=== Your First Analysis ===
+
+# '''Prepare Files''' - Place `osiris_preset.syx` and `osiris_all_presets.syx` in project directory
+# '''Run Analyzer''' - Execute `python updated_preset_analyzer.py`  
+# '''Review Results''' - Check generated JSON, NPY, and TXT files
+# '''Load in ML''' - Import NumPy vectors for machine learning applications
+
+{{See also|[[Basic Usage]]|[[Examples]]}}
+
+== Core Concepts ==
+
+=== Synthesizer Presets ===
+
+'''Synthesizer presets''' are collections of parameter settings that define a sound. The IDM Latent Space project focuses on:
+
+* '''Access Virus''' - Popular virtual analog synthesizer with 384 parameters
+* '''Osiris''' - Virus-compatible synthesizer with similar parameter structure
+* '''SysEx Format''' - System Exclusive MIDI data containing preset information
+
+=== Latent Space Representation ===
+
+'''Latent space''' refers to a compressed representation that captures the essential characteristics of the original data:
+
+{| class="wikitable"
+|-
+! Original Space !! Latent Space !! Compression Ratio
+|-
+| 384 parameters || 32 dimensions || 8.3% (12:1)
+|-
+| 384 parameters || 64 dimensions || 16.7% (6:1)  
+|-
+| 384 parameters || 128 dimensions || 33.3% (3:1)
+|}
+
+=== Importance Weighting ===
+
+Parameters are weighted by musical significance:
+
+{{Hierarchy
+| Filter Parameters || '''Highest Priority''' - Cutoff, resonance, envelope amount
+| LFO Parameters || '''High Priority''' - Rate, shape, modulation depth
+| Oscillator Parameters || '''Medium Priority''' - Waveform, tuning, mix level
+| Effects Parameters || '''Medium Priority''' - Distortion, delay, reverb
+| Envelope Parameters || '''Lower Priority''' - Attack, decay, sustain, release
+}}
+
+== Use Cases ==
+
+=== Research Applications ===
+
+* '''Music Information Retrieval''' - Analyze large preset databases
+* '''Generative Modeling''' - Train VAEs/GANs for preset generation
+* '''Classification Tasks''' - Automatic genre and style detection
+* '''Clustering Analysis''' - Discover preset families and relationships
+
+=== Creative Applications ===
+
+* '''Preset Interpolation''' - Morph between different sounds
+* '''Smart Recommendations''' - Find similar presets automatically  
+* '''Educational Tools''' - Understand synthesizer programming principles
+* '''DAW Integration''' - Import analysis results into music production workflows
+
+=== Technical Applications ===
+
+* '''Model Training''' - Use vectors as input features for ML models
+* '''Similarity Search''' - Find presets with similar characteristics
+* '''Dimensionality Visualization''' - Plot preset relationships in 2D/3D
+* '''Data Augmentation''' - Generate synthetic training data
+
+== Architecture ==
+
+=== System Components ===
+
+{{System architecture
+| component1 = '''SysEx Parser''' - Decode binary preset files using SysEx Toolkit
+| component2 = '''Parameter Extractor''' - Convert raw bytes to normalized values
+| component3 = '''Comparison Engine''' - Analyze differences against baseline presets
+| component4 = '''Importance Calculator''' - Weight parameters by musical significance  
+| component5 = '''Space Reducer''' - Create compact feature vector representations
+| component6 = '''Output Generator''' - Save results in multiple formats (JSON/NPY/CSV/TXT)
+}}
+
+=== Data Flow ===
+
+<pre>
+SysEx Files → Parser → Parameters → Comparison → Weighting → Reduction → Output
+     ↓           ↓         ↓           ↓          ↓          ↓        ↓
+osiris_*.syx  Raw Bytes  Normalized  Differences Importance  Vectors  Files
+</pre>
+
+== Academic Foundation ==
+
+{{Main|[[Academic Background]]}}
+
+The project is supported by comprehensive academic research documented in the '''KubMLOps''' paper series:
+
+* '''[[kubmlops-3.pdf|KubMLOps Volume 3]]''' - Distributed audio processing with Kubernetes
+* '''[[kubmlops-4.pdf|KubMLOps Volume 4]]''' - Latent space applications for electronic music
+
+These papers provide the theoretical foundation for:
+* Machine learning operations in audio processing
+* Kubernetes-based distributed computing for music analysis
+* Mathematical frameworks for dimensionality reduction
+* Evaluation metrics for preset similarity and generation
+
+== Community ==
+
+=== Contributing ===
+
+{{Main|[[Contributing Guide]]}}
+
+We welcome contributions from the community! Ways to get involved:
+
+* '''Bug Reports''' - Submit issues on GitHub
+* '''Feature Requests''' - Propose new functionality
+* '''Code Contributions''' - Submit pull requests  
+* '''Documentation''' - Improve wiki content
+* '''Research''' - Share findings and applications
+
+=== Support ===
+
+* '''GitHub Issues''' - Technical questions and bug reports
+* '''Wiki Discussions''' - Community questions and knowledge sharing
+* '''Academic Collaboration''' - Research partnerships and citations
+
+=== License ===
+
+This project is released under the '''[[MIT License]]''', allowing free use, modification, and distribution with attribution.
+
+== External Resources ==
+
+=== Related Projects ===
+
+* '''[https://magenta.tensorflow.org/ Magenta]''' - Google's music generation research
+* '''[https://github.com/tensorflow/magenta NSynth]''' - Neural audio synthesis dataset  
+* '''[https://essentia.upf.edu/ Essentia]''' - Audio analysis library
+* '''[https://librosa.org/ Librosa]''' - Python audio analysis toolkit
+
+=== Academic Resources ===
+
+* '''[https://arxiv.org/list/cs.SD/recent ArXiv Audio Processing]''' - Latest research papers
+* '''[https://ismir.net/ ISMIR Conference]''' - Music information retrieval research
+* '''[https://www.aes.org/ Audio Engineering Society]''' - Professional audio research
+* '''[https://computer-music.org/ Computer Music Journal]''' - Academic publication
+
+=== Industry Applications ===
+
+* '''[https://www.native-instruments.com/ Native Instruments]''' - Professional music software
+* '''[https://splice.com/ Splice]''' - AI-powered music creation platform  
+* '''[https://www.landr.com/ LANDR]''' - Automated mastering service
+* '''[https://endel.io/ Endel]''' - Adaptive ambient music generation
+
+== Site Map ==
+
+{{Site map
+| section1 = '''Documentation'''
+| section1_pages = [[Installation Guide]], [[API Reference]], [[Data Structures]], [[Examples]]
+| section2 = '''Research'''  
+| section2_pages = [[Academic Background]], [[Related Work]], [[Citations]]
+| section3 = '''Development'''
+| section3_pages = [[Contributing Guide]], [[Code Standards]], [[Testing]], [[Roadmap]]
+| section4 = '''Community'''
+| section4_pages = [[Discussion]], [[Support]], [[Showcase]]
+}}
+
+---
+
+{{Footer
+| last_updated = January 21, 2025
+| version = 1.0.0  
+| repository = https://github.com/shepherdvovkes/idmlatentspace
+| license = MIT License
+}}
+
+[[Category:Machine Learning]]
+[[Category:Electronic Music]]
+[[Category:Audio Analysis]]
+[[Category:Synthesizers]]
+[[Category:Research Projects]]
