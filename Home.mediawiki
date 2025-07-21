@@ -246,12 +246,19 @@ This project is released under the '''[[MIT License]]''', allowing free use, mod
 * '''[https://www.aes.org/ Audio Engineering Society]''' - Professional audio research
 * '''[https://computer-music.org/ Computer Music Journal]''' - Academic publication
 
+
 === Industry Applications ===
 
-* '''[https://www.native-instruments.com/ Native Instruments]''' - Professional music software
-* '''[https://splice.com/ Splice]''' - AI-powered music creation platform  
-* '''[https://www.landr.com/ LANDR]''' - Automated mastering service
-* '''[https://endel.io/ Endel]''' - Adaptive ambient music generation
+* '''[https://www.native-instruments.com/ Native Instruments]''' - Professional music software and synthesizer development
+* '''[https://splice.com/ Splice]''' - AI-powered music creation platform and sample library
+* '''[https://www.landr.com/ LANDR]''' - Automated mastering service with ML algorithms
+* '''[https://endel.io/ Endel]''' - Adaptive ambient music generation using AI
+* '''[https://www.access-music.de/ Access Virus C]''' - Hardware synthesizer with preset compatibility
+* '''[https://www.davesmith.com/ DSI Prophet 08]''' - Analog synthesizer with parameter automation
+* '''[https://www.access-music.de/wiki/Osiris DSP56300 - OSIRIS]''' - Virus emulation for Mac systems
+* '''[https://www.uaudio.com/ Universal Audio SPARK]''' - AI-powered music production assistant
+* '''[https://www.ableton.com/live/ Ableton Live 12]''' - Digital audio workstation with ML features
+* '''[https://maxforlive.com/ Max for Live]''' - Visual programming environment for Ableton Live
 
 == Site Map ==
 
