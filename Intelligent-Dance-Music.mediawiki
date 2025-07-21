@@ -1,0 +1,468 @@
+# Intelligent Dance Music (IDM)
+
+{{Infobox music genre
+| name = Intelligent Dance Music (IDM)
+| bgcolor = #BB88AA
+| color = white
+| stylistic_origins = [[Techno]], [[Ambient music|Ambient]], [[Experimental music|Experimental]], [[Breakbeat]]
+| cultural_origins = Early 1990s, [[United Kingdom]], [[United States]]
+| instruments = [[Synthesizer]]s, [[Drum machine]]s, [[Sampler (musical instrument)|Samplers]], [[Personal computer|Computers]], [[Software synthesizer]]s
+| popularity = Underground, peaked in mid-1990s to early 2000s
+| derivatives = [[Glitch (music)|Glitch]], [[Drill and bass]], [[Breakcore]]
+| subgenres = [[Ambient techno]], [[Braindance]], [[Drill and bass]], [[Glitch (music)|Glitch]], [[Microsound]], [[Clicks and cuts]]
+| fusiongenres = [[Ambient IDM]], [[Acid IDM]], [[Industrial IDM]]
+| regional_scenes = [[Warp Records]] (UK), [[Rephlex Records]] (UK), [[Planet Mu]] (UK), [[Ninja Tune]] (UK)
+| other_topics = [[Electronic music]], [[Experimental music]], [[Ambient music]]
+}}
+
+'''Intelligent Dance Music''' ('''IDM''') is a form of [[electronic dance music]] characterized by complex rhythms, unconventional time signatures, and cerebral compositions that prioritize listening over dancing. Emerging in the early 1990s, IDM represents a departure from mainstream dance music, incorporating elements of [[ambient music]], [[experimental music]], and advanced production techniques.
+
+== Overview ==
+
+IDM is distinguished by its emphasis on intricate programming, abstract melodies, and sophisticated sound design. Unlike traditional dance music designed for clubs, IDM is primarily intended for home listening, though it maintains rhythmic elements that connect it to its dance music roots. The genre is known for pushing the boundaries of electronic music production through innovative use of technology and unconventional approaches to rhythm and melody.
+
+=== Core Characteristics ===
+
+* '''Complex Rhythms''' - Irregular time signatures, polyrhythms, and intricate drum programming
+* '''Advanced Sound Design''' - Extensive use of digital signal processing and custom synthesis
+* '''Cerebral Composition''' - Intellectually engaging arrangements that reward careful listening  
+* '''Experimental Approach''' - Willingness to break conventional electronic music rules
+* '''Technology Integration''' - Heavy reliance on cutting-edge production software and hardware
+
+== History and Development ==
+
+=== Early Origins (1990-1993) ===
+
+IDM emerged from the convergence of several electronic music movements in the early 1990s. Key developments included:
+
+* '''Ambient House Evolution''' - Artists began creating more abstract, less dance-focused compositions
+* '''Breakbeat Experimentation''' - Producers started manipulating drum breaks in increasingly complex ways
+* '''Digital Technology Advancement''' - Improved sampling and sequencing technology enabled more intricate programming
+* '''Underground Scene Growth''' - Independent labels provided platforms for experimental electronic music
+
+=== Golden Age (1994-1999) ===
+
+The mid-1990s represented IDM's peak period of creativity and influence:
+
+* '''Label Establishment''' - [[Warp Records]], [[Rephlex Records]], and [[Planet Mu]] became central to the scene
+* '''Artist Recognition''' - [[Aphex Twin]], [[Autechre]], [[Squarepusher]], and [[Boards of Canada]] gained international acclaim
+* '''Genre Codification''' - Critical frameworks and fan communities solidified IDM's identity
+* '''Commercial Success''' - Several IDM releases achieved surprising mainstream recognition
+
+=== Modern Era (2000-Present) ===
+
+Contemporary IDM has evolved and diversified:
+
+* '''Digital Native Generation''' - New artists grew up with advanced production tools
+* '''Genre Hybridization''' - Increased fusion with other electronic and acoustic genres  
+* '''Global Expansion''' - IDM scenes developed worldwide beyond the UK and US
+* '''Streaming Era Adaptation''' - Artists adapted to new distribution and discovery methods
+
+== Substyles and Variants ==
+
+=== Ambient IDM ===
+
+{{Main|Ambient techno}}
+
+'''Ambient IDM''' emphasizes atmospheric textures and minimal rhythmic elements while maintaining the genre's characteristic complexity.
+
+'''Key Features:'''
+* Sparse, evolving drum patterns
+* Extended ambient passages
+* Field recording integration
+* Drone and texture focus
+* Minimal melodic content
+
+'''Notable Artists:'''
+* '''[[Boards of Canada]]''' - Masters of nostalgic, analog-textured ambient IDM
+* '''[[Biosphere]]''' - Arctic-inspired ambient techno with IDM influences  
+* '''[[Global Communication]]''' - Pioneered the ambient-IDM crossover
+* '''[[The Orb]]''' - Ambient house with increasingly complex programming
+
+'''Essential Albums:'''
+* ''Music Has the Right to Children'' (1998) - Boards of Canada
+* ''Substrata'' (1997) - Biosphere
+* ''76:14'' (1994) - Global Communication
+
+=== Braindance ===
+
+'''Braindance''' is a term coined by [[Rephlex Records]] to describe IDM that emphasizes rhythmic complexity and cerebral engagement.
+
+'''Key Features:'''
+* Extremely complex drum programming
+* Rapid tempo and rhythm changes
+* Mathematical precision in composition
+* Minimal melodic elements
+* Focus on percussive textures
+
+'''Notable Artists:'''
+* '''[[Aphex Twin]]''' - Genre pioneer with unmatched rhythmic invention
+* '''[[Squarepusher]]''' - Jazz-fusion influenced bass and breakbeat complexity
+* '''[[µ-Ziq]]''' - Playful, melody-driven braindance
+* '''[[Luke Vibert]]''' - Acid-influenced braindance pioneer
+
+'''Essential Albums:'''
+* ''Richard D. James Album'' (1996) - Aphex Twin
+* ''Hard Normal Daddy'' (1997) - Squarepusher  
+* ''Lunatic Harness'' (1997) - µ-Ziq
+
+=== Drill and Bass ===
+
+'''Drill and Bass''' represents IDM's most rhythmically aggressive substyle, featuring heavily processed breakbeats at high tempos.
+
+'''Key Features:'''
+* Heavily chopped and processed drum breaks
+* High-tempo compositions (160+ BPM)
+* Aggressive, confrontational sound design
+* Minimal harmonic content
+* Jungle/drum and bass influences
+
+'''Notable Artists:'''
+* '''[[Squarepusher]]''' - Pioneered the style with jazz-fusion elements
+* '''[[Aphex Twin]]''' - Contributed several landmark drill and bass tracks
+* '''[[Venetian Snares]]''' - Extreme tempo and complexity specialist
+* '''[[Breakage]]''' - Modern drill and bass practitioner
+
+'''Essential Tracks:'''
+* "Come On My Selector" (1997) - Squarepusher
+* "Bucephalus Bouncing Ball" (1997) - Aphex Twin
+* "Szamár Madár" (2005) - Venetian Snares
+
+=== Glitch ===
+
+{{Main|Glitch (music)}}
+
+'''Glitch''' IDM incorporates digital artifacts, clicks, cuts, and system errors as compositional elements.
+
+'''Key Features:'''
+* Digital artifacts as musical elements
+* Microsound techniques
+* Stuttering, fragmented rhythms
+* Minimal, precise compositions
+* Focus on texture over melody
+
+'''Notable Artists:'''
+* '''[[Oval]]''' - CD skipping pioneer and glitch originator
+* '''[[Alva Noto]]''' - Minimalist digital aesthetics
+* '''[[Fennesz]]''' - Guitar-processing glitch specialist
+* '''[[Tim Hecker]]''' - Ambient-glitch hybrid approach
+
+'''Essential Albums:'''
+* ''94diskont'' (1995) - Oval
+* ''Xerrox Vol. 1'' (2007) - Alva Noto
+* ''Endless Summer'' (2001) - Fennesz
+
+=== Microsound ===
+
+'''Microsound''' focuses on extremely short sonic events and granular synthesis techniques.
+
+'''Key Features:'''
+* Granular synthesis emphasis
+* Microscopic time scales
+* Particle-based composition
+* Minimal traditional rhythm
+* Scientific approach to sound
+
+'''Notable Artists:'''
+* '''[[Ryoji Ikeda]]''' - Data-focused microsound compositions
+* '''[[Kim Cascone]]''' - "Post-digital" aesthetic pioneer  
+* '''[[Francisco López]]''' - Extreme minimalist approach
+* '''[[Raster-Noton]]''' - Label collective specializing in microsound
+
+'''Essential Albums:'''
+* ''Dataplex'' (2005) - Ryoji Ikeda
+* ''Residualism'' (2002) - Kim Cascone
+
+=== Acid IDM ===
+
+'''Acid IDM''' combines IDM's complexity with the squelching basslines characteristic of [[acid house]] and [[acid techno]].
+
+'''Key Features:'''
+* TB-303 or similar acid basslines
+* Complex rhythmic programming over acid foundations
+* Psychedelic sound processing
+* Nostalgic rave references
+* Melodic accessibility within complexity
+
+'''Notable Artists:'''
+* '''[[AFX]]''' (Aphex Twin alias) - Acid-focused IDM exploration
+* '''[[Luke Vibert]]''' - Acid house revival pioneer in IDM
+* '''[[Ceephax Acid Crew]]''' - Squarepusher's brother, pure acid-IDM
+* '''[[µ-Ziq]]''' - Melodic acid-influenced compositions
+
+'''Essential Albums:'''
+* ''Analord'' series (2005) - AFX
+* ''YosepH'' (2001) - Luke Vibert
+* ''Ceephax Acid Crew'' (2003) - Ceephax Acid Crew
+
+=== Industrial IDM ===
+
+'''Industrial IDM''' incorporates harsh, mechanical sounds and dark atmospheres from [[industrial music]].
+
+'''Key Features:'''
+* Harsh, metallic textures
+* Dark, oppressive atmospheres
+* Mechanical rhythm patterns
+* Noise elements integration
+* Dystopian aesthetic themes
+
+'''Notable Artists:'''
+* '''[[Autechre]]''' - Later period industrial-influenced works
+* '''[[Venetian Snares]]''' - Dark, complex industrial rhythms
+* '''[[Gridlock]]''' - Industrial-IDM hybrid specialist
+* '''[[Scorn]]''' - Dub-influenced industrial IDM
+
+'''Essential Albums:'''
+* ''Confield'' (2001) - Autechre
+* ''Rossz Csillag Alatt Született'' (2005) - Venetian Snares
+
+== Production Techniques ==
+
+=== Hardware and Software ===
+
+IDM producers utilize a distinctive toolkit:
+
+'''Classic Hardware:'''
+* '''[[Roland TR-808]]''' - Drum programming foundation
+* '''[[Akai MPC]]''' - Sampling and sequencing
+* '''[[Elektron Octatrack]]''' - Modern sampling and manipulation
+* '''[[Access Virus]]''' - Synthesizer programming and preset analysis
+* '''[[Roland TB-303]]''' - Acid bassline generation
+
+'''Essential Software:'''
+* '''[[Renoise]]''' - Tracker-based sequencing popular in IDM
+* '''[[Reaktor]]''' - Modular synthesis and custom instrument design
+* '''[[Max/MSP]]''' - Custom software development for artists
+* '''[[Ableton Live]]''' - Modern production and performance platform
+* '''[[Supercollider]]''' - Algorithmic composition platform
+
+=== Sound Design Approaches ===
+
+'''Granular Synthesis:'''
+* Microsonic manipulation of audio particles
+* Time-stretching without pitch alteration
+* Texture creation from minimal source material
+
+'''Digital Signal Processing:'''
+* Complex filter chains and modulation
+* Custom effect programming
+* Real-time audio manipulation
+
+'''Sampling Techniques:'''
+* Extreme time-stretching and pitch-shifting
+* Layered sampling with mathematical precision
+* Found sound integration and processing
+
+=== Rhythmic Programming ===
+
+'''Polyrhythmic Structures:'''
+* Multiple simultaneous rhythm patterns
+* Prime number-based loop lengths
+* Interlocking rhythmic cycles
+
+'''Breakbeat Manipulation:'''
+* Extreme chopping and rearrangement
+* Tempo modulation and stuttering effects
+* Layered percussion programming
+
+== Cultural Impact and Influence ==
+
+=== Electronic Music Evolution ===
+
+IDM significantly influenced the development of electronic music:
+
+* '''Production Standards''' - Raised technical and creative expectations
+* '''Artistic Legitimacy''' - Established electronic music as serious art form  
+* '''Technology Advancement''' - Drove innovation in music software and hardware
+* '''Genre Proliferation''' - Spawned numerous electronic music substyles
+
+=== Contemporary Relevance ===
+
+Modern manifestations of IDM influence include:
+
+* '''Experimental Hip-Hop''' - Complex production techniques in rap music
+* '''Post-Dubstep''' - Rhythmic complexity in bass music  
+* '''Neurohop''' - IDM-influenced drum and bass evolution
+* '''Ambient Techno Revival''' - Return to atmospheric electronic music
+
+=== Academic Recognition ===
+
+IDM has gained scholarly attention:
+
+* '''Music Technology Studies''' - Analysis of production innovations
+* '''Cultural Studies''' - Examination of underground music scenes
+* '''Computer Music Research''' - Algorithmic composition studies
+* '''Sound Studies''' - Investigation of digital aesthetics
+
+== Regional Scenes and Labels ==
+
+=== United Kingdom ===
+
+'''Warp Records''' (Sheffield)
+* Founded 1989, became IDM's most influential label
+* Artists: Aphex Twin, Autechre, Boards of Canada, Clark
+* Established the commercial viability of experimental electronic music
+
+'''Rephlex Records''' (London)  
+* Founded 1991 by Aphex Twin and Grant Wilson-Claridge
+* Focus: Braindance and experimental electronic music
+* Artists: AFX, Luke Vibert, Squarepusher, µ-Ziq
+
+'''Planet Mu''' (London)
+* Founded 1995 by Mike Paradinas (µ-Ziq)
+* Evolution from IDM to footwork and experimental bass
+* Artists: Venetian Snares, Kuedo, Jlin, Ruby My Dear
+
+'''Ninja Tune''' (London)
+* Founded 1990, broader electronic music focus
+* IDM adjacent artists and downtempo specialists
+* Artists: Amon Tobin, Bonobo, The Cinematic Orchestra
+
+=== United States ===
+
+'''Kranky''' (Chicago)
+* Ambient-focused IDM and post-rock
+* Artists: Tim Hecker, Loscil, Stars of the Lid
+
+'''Mille Plateaux''' (Originally Germany, US distribution)
+* Glitch and microsound specialists  
+* Artists: Oval, Alva Noto, Ryoji Ikeda
+
+'''Schematic Records''' (Miami)
+* US IDM scene development in the 1990s
+* Artists: Phoenicia, Richard Devine, Merck
+
+=== Global Development ===
+
+'''Germany:'''
+* '''Raster-Noton''' - Minimalist electronic and microsound
+* Strong academic electronic music tradition
+
+'''Japan:'''
+* Unique IDM aesthetic development
+* Artists: Ryoji Ikeda, Rei Harakami, World's End Girlfriend
+
+'''Scandinavia:'''
+* Cold ambient-IDM specialization
+* Artists: Biosphere (Norway), Ulver (Norway)
+
+== Technical Analysis ==
+
+=== Harmonic Characteristics ===
+
+IDM typically employs:
+* '''Modal Harmony''' - Scales outside major/minor tonality
+* '''Quartal Harmony''' - Fourth-based chord structures  
+* '''Microtonal Elements''' - Pitches between traditional semitones
+* '''Spectral Composition''' - Harmony derived from frequency analysis
+
+=== Rhythmic Complexity ===
+
+Mathematical approaches to rhythm:
+* '''Prime Number Loops''' - Loop lengths of 7, 11, 13 beats
+* '''Polymetric Structures''' - Simultaneous multiple time signatures
+* '''Algorithmic Generation''' - Computer-generated rhythmic patterns
+* '''Euclidean Rhythms''' - Geometrically distributed beat patterns
+
+=== Form and Structure ===
+
+Typical IDM compositional approaches:
+* '''Through-Composed''' - Continuous development without repetition
+* '''Modular Construction''' - Building blocks rearranged dynamically  
+* '''Generative Systems''' - Self-evolving compositional algorithms
+* '''Narrative Arc''' - Emotional journey over traditional song structure
+
+== Equipment and Technology ==
+
+=== Historic Hardware ===
+
+'''Samplers:'''
+* '''Akai S1000''' - Industry standard in early IDM
+* '''E-mu SP-1200''' - Lo-fi sampling character
+* '''Ensoniq ASR-10''' - Advanced sampling synthesis
+
+'''Synthesizers:'''
+* '''Roland JV/XV Series''' - Comprehensive sound libraries
+* '''Yamaha DX7''' - FM synthesis textures
+* '''Nord Lead''' - Virtual analog synthesis
+
+'''Sequencers:'''
+* '''Atari ST + Cubase''' - MIDI sequencing standard
+* '''Roland MC-202''' - Compact groove composition
+* '''Elektron Monomachine''' - Modern IDM production
+
+=== Software Evolution ===
+
+'''Early Digital Audio Workstations:'''
+* '''Pro Tools''' - Professional recording standard
+* '''Logic Audio''' - Comprehensive MIDI and audio
+* '''Cubase VST''' - VST plugin standard establishment
+
+'''Specialized IDM Software:'''
+* '''AudioMulch''' - Modular audio processing
+* '''Csound''' - Academic computer music language
+* '''Pure Data''' - Open-source visual programming
+
+=== Contemporary Tools ===
+
+'''Modern Production:'''
+* '''Bitwig Studio''' - Advanced modulation and sampling
+* '''Reason''' - Rack-based synthesis and effects
+* '''VCV Rack''' - Virtual modular synthesis
+
+'''AI and Machine Learning:'''
+* '''AIVA''' - AI composition assistance
+* '''Google Magenta''' - Machine learning music tools
+* '''OpenAI MuseNet''' - Large-scale music generation
+
+== Future Directions ==
+
+=== Emerging Technologies ===
+
+* '''Spatial Audio''' - 3D sound positioning and movement
+* '''Neural Networks''' - AI-assisted composition and sound design
+* '''Quantum Computing''' - Potential for ultra-complex calculations
+* '''Biodata Sonification''' - Converting biological data to music
+
+=== Genre Evolution ===
+
+* '''Post-IDM''' - Reaction against IDM's established conventions
+* '''Neo-IDM''' - Young artists rediscovering classic techniques
+* '''Cross-Genre Fusion''' - Integration with trap, drill, and other styles
+* '''Live Coding''' - Real-time algorithmic performance
+
+=== Cultural Trends ===
+
+* '''Streaming Optimization''' - Adapting to algorithm-driven discovery
+* '''Social Media Integration''' - Short-form content creation
+* '''Virtual Reality''' - Immersive audio-visual experiences
+* '''Blockchain Distribution''' - Decentralized music distribution
+
+== See Also ==
+
+* [[Electronic music]]
+* [[Experimental music]]
+* [[Ambient music]]
+* [[Techno]]
+* [[Breakbeat]]
+* [[Glitch (music)]]
+* [[Computer music]]
+* [[Algorithmic composition]]
+
+== References ==
+
+{{Reflist}}
+
+== External Links ==
+
+* [https://warp.net/ Warp Records Official Site]
+* [https://rephlex.com/ Rephlex Records Archive]  
+* [https://planet.mu/ Planet Mu Records]
+* [https://www.discogs.com/genre/Electronic IDM Discography on Discogs]
+* [https://rateyourmusic.com/genre/IDM/ IDM on Rate Your Music]
+
+[[Category:Electronic music genres]]
+[[Category:Experimental music]]
+[[Category:British music]]
+[[Category:1990s in music]]
+[[Category:Intelligent dance music| ]]
